@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primer Mes 💖</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>✨ Feliz Primer Mes, Amor ✨</h1>
+        <p class="intro">Hace 30 días comenzamos esta historia… y cada día ha sido más especial que el anterior. 💕</p>
+        
+        <div class="hearts">
+            <span>💖</span>
+            <span>💗</span>
+            <span>💞</span>
+            <span>💓</span>
+        </div>
+
+        <div class="message-box">
+            <h2>Para Ti ❤️</h2>
+            <p>
+                Desde el primer día supe que esto sería diferente, que tus abrazos serían mi lugar favorito 
+                y tu sonrisa mi motivación diaria.  
+                Gracias por un mes lleno de risas, amor y momentos que guardaré siempre.  
+                ¡Por muchos meses más juntos! 🥰
+            </p>
+        </div>
+
+        <button onclick="showSurprise()">🎁 Mi novia</button>
+
+        <div class="surprise" id="surprise">
+            <img src="amor.jpg" alt="Nosotros">
+            <p>Te amo hoy, mañana y siempre. 💘</p>
+            <p>De:Miguel</p>
+            <p>Para:Madison</p>
+        </div>
+    </div>
+
+    <script>
+        function showSurprise(){
+            document.getElementById('surprise').style.display = 'block';
+        }
+    </script>
+</body>
+</html>
